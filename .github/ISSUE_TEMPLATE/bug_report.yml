@@ -1,0 +1,34 @@
+name: Error técnico
+description: Reporta un problema de funcionamiento del sitio o de su documentación.
+title: "[Error] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este Issue será público. No incluyas denuncias, testimonios, expedientes, documentos laborales ni datos personales, tampoco en capturas o enlaces. La recepción de reportes laborales está cerrada.
+  - type: checkboxes
+    id: public-content
+    attributes:
+      label: Contenido público
+      options:
+        - label: Este reporte es técnico y no contiene datos personales ni evidencia de un caso laboral.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema
+      description: Explica qué falla y qué esperabas que ocurriera.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      description: Usa información genérica o datos ficticios; no identifiques a personas ni describas un caso real.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Navegador y dispositivo
+      placeholder: Por ejemplo, Firefox en Android.

@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: GPL-2.0-only -->
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Consulta pública de reportes sobre prácticas laborales en México, con fuentes, contexto y criterios de revisión.">
+    <meta name="theme-color" content="#125b50">
+    <title>Buró Patronal · Información laboral en México</title>
+    <link rel="stylesheet" href="./assets/styles.css">
+    <script type="module" src="./assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header wrap">
+      <a class="wordmark" href="./">Buró Patronal</a>
+      <nav aria-label="Principal">
+        <a href="#reportes">Consultar</a>
+        <a href="#criterios">Criterios</a>
+        <a href="https://github.com/CripterHack/BuroPatronal">GitHub</a>
+      </nav>
+    </header>
+    <main id="contenido" class="wrap">
+      <section class="intro" aria-labelledby="titulo">
+        <h1 id="titulo">Información laboral para decidir mejor.</h1>
+        <p>Consulta reportes públicos sobre prácticas laborales en México. Cada reporte requiere fuentes, contexto y revisión.</p>
+        <div class="intro-links">
+          <a href="#reportes">Consultar reportes</a>
+          <a href="#criterios">Conocer los criterios</a>
+        </div>
+      </section>
+
+      <section id="reportes" class="directory" aria-labelledby="directorio-titulo">
+        <h2 id="directorio-titulo">Consultar reportes</h2>
+        <p>El catálogo comienza vacío. No tener reportes no acredita buenas prácticas.</p>
+        <form id="filters" role="search" aria-label="Filtrar reportes">
+          <div class="field search-field">
+            <label for="query">Empresa o palabra clave</label>
+            <input id="query" name="query" type="search" placeholder="Buscar en los reportes" autocomplete="off" maxlength="200">
+          </div>
+          <div class="field">
+            <label for="state">Estado</label>
+            <select id="state" name="state"><option value="">Todos los estados</option></select>
+          </div>
+          <div class="field">
+            <label for="category">Categoría</label>
+            <select id="category" name="category"><option value="">Todas las categorías</option></select>
+          </div>
+          <button type="reset">Limpiar filtros</button>
+        </form>
+        <p id="result-count" class="result-count" role="status" aria-live="polite"></p>
+        <div id="results"></div>
+        <noscript><p>Activa JavaScript para buscar. También puedes consultar el <a href="./data/reports.json">catálogo público en JSON</a> y los <a href="https://github.com/CripterHack/BuroPatronal/blob/master/docs/MODERATION.md">criterios de revisión</a>.</p></noscript>
+      </section>
+
+      <section id="criterios" class="criteria" aria-labelledby="criterios-titulo">
+        <h2 id="criterios-titulo">Cómo leer los reportes</h2>
+        <div class="criteria-columns">
+          <div><h3>Reportado</h3><p>Describe una situación de interés laboral basada en fuentes públicas y verificables, con su contexto. No implica una conclusión judicial.</p></div>
+          <div><h3>Documentado</h3><p>Incluye evidencia de fuentes públicas (por ejemplo, medios, comunicados o registros oficiales) con referencia clara. No supone una determinación judicial.</p></div>
+          <div><h3>Con resolución</h3><p>Informa sobre resoluciones públicas relacionadas, con su fuente y contexto. Debe precisar su alcance y firmeza. No reemplaza una decisión de la autoridad.</p></div>
+        </div>
+        <p class="methodology-link"><a href="https://github.com/CripterHack/BuroPatronal/blob/master/docs/MODERATION.md">Leer los criterios de revisión y rectificación</a></p>
+      </section>
+
+      <aside class="privacy" aria-labelledby="privacidad-titulo">
+        <h2 id="privacidad-titulo">Primero, tu privacidad.</h2>
+        <p>No compartas testimonios ni documentos personales en Issues o pull requests públicos. <a href="https://github.com/CripterHack/BuroPatronal/blob/master/docs/PRIVACY.md">Leer la política de privacidad</a>.</p>
+      </aside>
+    </main>
+    <footer class="site-footer wrap">
+      <p>Proyecto en <a href="https://github.com/CripterHack/BuroPatronal">GitHub</a>. Iniciativa independiente, sin carácter oficial ni asesoría legal.</p>
+      <p>Código bajo <a href="https://github.com/CripterHack/BuroPatronal/blob/master/LICENSE">GPL v2</a>.</p>
+    </footer>
+  </body>
+</html>

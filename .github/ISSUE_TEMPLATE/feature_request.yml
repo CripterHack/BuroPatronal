@@ -1,0 +1,29 @@
+name: Propuesta de mejora
+description: Sugiere un cambio técnico, de accesibilidad o de documentación.
+title: "[Mejora] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este Issue será público. No lo uses para reportar empresas, enviar testimonios, adjuntar evidencia o publicar datos personales. La recepción de reportes laborales está cerrada.
+  - type: checkboxes
+    id: public-content
+    attributes:
+      label: Contenido público
+      options:
+        - label: Esta propuesta no contiene denuncias, evidencia de casos laborales ni datos personales.
+          required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Necesidad
+      description: Describe a quién ayuda la mejora y qué problema resuelve.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Cambio propuesto
+      description: Explica el resultado deseado y cualquier alternativa que hayas considerado.
+    validations:
+      required: true

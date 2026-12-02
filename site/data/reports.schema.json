@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cripterhack.github.io/BuroPatronal/data/reports.schema.json",
+  "title": "Catálogo público de Buró Patronal",
+  "description": "Solo reportes revisados y aptos para publicación. La validación estructural no sustituye la revisión editorial ni jurídica.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "reports"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "reports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "company",
+          "state",
+          "category",
+          "summary",
+          "status",
+          "published_at",
+          "updated_at",
+          "sources"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^BP-[0-9]{4}-[0-9]{4}$"
+          },
+          "company": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "Aguascalientes",
+              "Baja California",
+              "Baja California Sur",
+              "Campeche",
+              "Chiapas",
+              "Chihuahua",
+              "Ciudad de México",
+              "Coahuila",
+              "Colima",
+              "Durango",
+              "Estado de México",
+              "Guanajuato",
+              "Guerrero",
+              "Hidalgo",
+              "Jalisco",
+              "Michoacán",
+              "Morelos",
+              "Nayarit",
+              "Nuevo León",
+              "Oaxaca",
+              "Puebla",
+              "Querétaro",
+              "Quintana Roo",
+              "San Luis Potosí",
+              "Sinaloa",
+              "Sonora",
+              "Tabasco",
+              "Tamaulipas",
+              "Tlaxcala",
+              "Veracruz",
+              "Yucatán",
+              "Zacatecas"
+            ]
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "salarios",
+              "jornada",
+              "prestaciones",
+              "discriminacion",
+              "seguridad",
+              "contratacion",
+              "otros"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "reportado",
+              "documentado",
+              "resolucion"
+            ]
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "title",
+                "url",
+                "published_at"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://[^\\s/?#@\\\\]+(?:[/?#][^\\s\\\\]*)?$"
+                },
+                "published_at": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                }
+              }
+            }
+          },
+          "response": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "summary",
+              "url",
+              "published_at"
+            ],
+            "properties": {
+              "summary": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://[^\\s/?#@\\\\]+(?:[/?#][^\\s\\\\]*)?$"
+              },
+              "published_at": {
+                "type": "string",
+                "format": "date",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$comment": "scripts/validate.py añade unicidad de IDs y orden cronológico. Los validadores JSON Schema deben activar la comprobación de formatos date y uri."
+}
