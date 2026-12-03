@@ -1,0 +1,42 @@
+name: GlobaLeaks isolated synthetic startup
+on:
+  push:
+    branches: [test/globaleaks-piloto-local]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Resolve official image and test isolated startup
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker pull --platform linux/amd64 globaleaks/globaleaks:latest
+          digest="$(docker image inspect --format '{{index .RepoDigests 0}}' globaleaks/globaleaks:latest)"
+          test -n "$digest"
+          printf 'Official image digest: %s\n' "$digest"
+          docker network create --internal bp-pilot
+          docker volume create bp-pilot-data
+          cleanup() { docker rm -f bp-pilot >/dev/null 2>&1 || true; docker volume rm bp-pilot-data >/dev/null 2>&1 || true; docker network rm bp-pilot >/dev/null 2>&1 || true; }
+          trap cleanup EXIT
+          start() {
+            docker run --detach --name bp-pilot --platform linux/amd64 --network bp-pilot --memory 2g --cpus 2               --mount source=bp-pilot-data,target=/var/globaleaks               --publish 127.0.0.1:18080:8080 "$digest" >/dev/null
+          }
+          wait_http() {
+            for i in $(seq 1 60); do
+              code="$(curl -sS -o /dev/null --max-time 5 -w '%{http_code}' http://127.0.0.1:18080/ || true)"
+              case "$code" in 200|301|302|303|307|308) printf 'Loopback HTTP %s\n' "$code"; return 0;; esac
+              sleep 2
+            done
+            return 1
+          }
+          start
+          wait_http
+          docker exec bp-pilot test -d /var/globaleaks
+          docker rm -f bp-pilot >/dev/null
+          start
+          wait_http
+          docker exec bp-pilot test -d /var/globaleaks
+          echo 'Synthetic startup and restart completed; no submission, account, external service, or public intake.'
