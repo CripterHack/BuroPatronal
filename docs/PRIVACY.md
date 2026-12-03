@@ -4,7 +4,7 @@ Este documento describe decisiones técnicas y criterios iniciales. **No sustitu
 
 ## Qué hace el sitio inicial
 
-El sitio es estático y consulta un archivo JSON público alojado junto a sus páginas. El catálogo comienza vacío. No hay formulario de denuncia, cuenta de usuario, almacenamiento privado ni sistema de recepción de documentos.
+El sitio es estático y consulta un archivo JSON público alojado junto a sus páginas. El catálogo comienza vacío. No hay formulario privado de denuncia, cuenta propia, almacenamiento privado ni recepción de documentos. Las propuestas de fuentes mediante Issues son públicas y muestran la cuenta de GitHub; no constituyen recepción anónima ni privada.
 
 El código del proyecto no incorpora analítica ni rastreadores. GitHub, como proveedor del repositorio y del alojamiento, puede procesar datos técnicos de las visitas conforme a [su declaración de privacidad](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Los enlaces a sitios externos llevan a servicios con sus propias condiciones.
 
@@ -20,7 +20,7 @@ El historial de Git conserva versiones anteriores. Borrar un archivo o editar un
 - Preferir resúmenes neutrales y enlaces revisados en lugar de copias de expedientes o documentos completos.
 - Evitar identificar a personas trabajadoras, testigos, denunciantes u otras personas físicas.
 - Revisar las fuentes enlazadas para no amplificar una exposición de datos personales.
-- Mantener las propuestas pendientes de revisión y la evidencia fuera del repositorio público.
+- Mantener los testimonios, evidencia privada y notas de revisión fuera del repositorio público. Las propuestas por Issues se limitan a referencias ya públicas y no deben contener datos personales innecesarios.
 - Explicar los límites de confidencialidad antes de recibir material; no prometer anonimato o eliminación total que no puedan garantizarse.
 - Definir acceso, conservación y eliminación del material privado antes de abrir la recepción.
 

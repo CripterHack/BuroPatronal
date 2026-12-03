@@ -1,6 +1,6 @@
 # Criterios iniciales de moderación
 
-Este documento define el proceso previsto para el catálogo. **La recepción y publicación de reportes reales permanece cerrada** hasta contar con responsables de moderación, revisión legal, aviso de privacidad y un canal privado de recepción, réplica y rectificación.
+Este documento define el proceso previsto para el catálogo. **La recepción confidencial y publicación de reportes reales permanece cerrada** hasta contar con responsables de moderación, revisión legal, aviso de privacidad y un canal privado de recepción, réplica y rectificación.
 
 ## Principios de publicación
 
@@ -36,10 +36,10 @@ Un cambio de estado necesita revisión editorial; no se infiere del número de r
 
 ## Flujo de revisión previsto
 
-1. **Recepción privada:** recibir la propuesta por el canal que se habilite, con información sobre su tratamiento y límites de confidencialidad. No prometer anonimato absoluto.
+1. **Propuesta de fuente pública:** recibir referencias ya públicas por Issues, con advertencia visible de que son públicos y muestran la cuenta. No solicitar testimonios, acusaciones nuevas ni evidencia privada. La recepción confidencial sigue cerrada hasta habilitar un canal adecuado.
 2. **Evaluación inicial:** verificar pertinencia, duplicados, identidad de la empresa y datos personales. Rechazar o pedir aclaraciones cuando el respaldo no sea suficiente.
 3. **Revisión de fuentes y redacción:** preparar un resumen neutral y documentar internamente las decisiones, fuera del repositorio público si contienen información reservada.
-4. **Revisión humana:** una persona responsable confirma los criterios de publicación y la minimización de datos antes de proponer el registro público.
+4. **Revisión humana:** el responsable del proyecto autoriza expresamente el registro público exacto tras confirmar criterios y minimización de datos. Ningún Issue ni etiqueta constituye aprobación automática.
 5. **Publicación:** incorporar solo el registro aprobado y sus fuentes públicas; asignar identificador y fechas. La comprobación automática es un control adicional de estructura.
 6. **Seguimiento:** revisar nuevas fuentes, enlaces rotos, respuestas, resoluciones y solicitudes de corrección.
 

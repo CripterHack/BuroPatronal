@@ -22,7 +22,7 @@ Estos puntos son condiciones de apertura del catálogo:
 - [ ] Comprobar accesibilidad, seguridad y funcionamiento con datos ficticios fuera del catálogo público.
 - [ ] Revisar y aprobar manualmente el primer registro antes de integrarlo.
 
-Los Issues y las pull requests públicas no sustituyen el canal de recepción. La aprobación automática del esquema tampoco sustituye la revisión humana.
+Los Issues permiten temporalmente sugerir fuentes ya públicas, sin testimonios ni datos personales; no son anónimos ni sustituyen el canal confidencial de recepción. La inclusión en el catálogo requiere autorización expresa del responsable del proyecto. Las pull requests públicas no reciben evidencia privada. La aprobación automática del esquema tampoco sustituye la revisión humana.
 
 ## Evolución de la consulta
 
