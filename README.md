@@ -2,7 +2,7 @@
 
 Directorio público y comunitario de reportes sobre presuntos abusos laborales e incumplimientos de la Ley Federal del Trabajo en México. Busca ayudar a las personas a consultar antecedentes y tomar decisiones informadas antes de postularse o aceptar un empleo.
 
-**Estado del proyecto:** base inicial en desarrollo. El catálogo comienza vacío; todavía no se reciben ni publican denuncias. Antes de incorporar reportes reales deben estar listos el proceso de moderación, la revisión legal y un canal privado de recepción y rectificación.
+**Estado del proyecto:** base inicial en desarrollo. El catálogo comienza vacío. Se aceptan únicamente propuestas de fuentes ya públicas mediante Issues; no se reciben testimonios privados ni denuncias anónimas. Antes de incorporar reportes reales deben estar listos el proceso de moderación, la revisión legal y un canal privado de recepción y rectificación.
 
 ## Propósito y alcance
 
@@ -80,7 +80,7 @@ No se publican ejemplos con empresas reales ni registros de prueba en el catálo
 
 ## Participar
 
-Lee [la guía de contribución](CONTRIBUTING.md), [los criterios de moderación](docs/MODERATION.md) y [la política inicial de privacidad](docs/PRIVACY.md). Los Issues y las pull requests se utilizan para trabajo técnico y documental; **no son un canal para presentar denuncias, testimonios, documentos laborales ni datos personales**.
+Lee [la guía de contribución](CONTRIBUTING.md), [los criterios de moderación](docs/MODERATION.md) y [la política inicial de privacidad](docs/PRIVACY.md). Los Issues admiten trabajo técnico y [propuestas de fuentes públicas](https://github.com/CripterHack/BuroPatronal/issues/new?template=public_source.yml). Son públicos, muestran la cuenta de quien participa y no son un canal anónimo ni de recepción de testimonios. Una propuesta no se incluye en el catálogo sin revisión humana y autorización expresa del responsable del proyecto; las pull requests no reciben evidencia privada.
 
 La [hoja de ruta](docs/ROADMAP.md) describe las condiciones pendientes antes de abrir el catálogo a reportes reales.
 

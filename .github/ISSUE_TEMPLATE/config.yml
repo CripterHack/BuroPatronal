@@ -2,4 +2,4 @@ blank_issues_enabled: false
 contact_links:
   - name: Antes de participar
     url: https://github.com/CripterHack/BuroPatronal/blob/master/CONTRIBUTING.md
-    about: Los Issues son públicos y solo se usan para trabajo técnico. No envíes denuncias, evidencia ni datos personales; la recepción está cerrada.
+    about: Los Issues son públicos. Solo mejoras técnicas o propuestas de fuentes ya públicas; no compartas testimonios, acusaciones nuevas, evidencia privada ni datos personales.

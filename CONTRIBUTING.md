@@ -1,12 +1,12 @@
 # Contribuir a Buró Patronal
 
-Gracias por ayudar a construir una herramienta pública sobre condiciones laborales en México. En esta etapa recibimos mejoras de código, accesibilidad, documentación y funcionamiento del sitio.
+Gracias por ayudar a construir una herramienta pública sobre condiciones laborales en México. En esta etapa recibimos mejoras de código, accesibilidad, documentación, funcionamiento del sitio y propuestas de fuentes ya públicas.
 
 ## Antes de abrir un Issue o una pull request
 
-Todo lo publicado en GitHub es público y puede conservarse en el historial, correos, copias o bifurcaciones. No incluyas testimonios, nombres de personas, contactos privados, expedientes, contratos, recibos, identificaciones ni capturas de conversaciones. No abras Issues o pull requests para acusar a una empresa o enviar evidencia.
+Todo lo publicado en GitHub es público y puede conservarse en el historial, correos, copias o bifurcaciones. No incluyas testimonios, nombres de personas, contactos privados, expedientes, contratos, recibos, identificaciones ni capturas de conversaciones. No abras Issues o pull requests para formular acusaciones nuevas o enviar evidencia privada.
 
-Todavía no existe un canal privado habilitado para recibir reportes ni solicitudes que requieran identificar a una persona. Su definición es un requisito previo a la apertura del catálogo. Los Issues técnicos no sustituyen ese canal.
+Todavía no existe un canal privado habilitado para recibir reportes ni solicitudes que requieran identificar a una persona. Su definición es un requisito previo a la apertura del catálogo. Los Issues no sustituyen ese canal. Puedes [proponer una fuente ya pública](https://github.com/CripterHack/BuroPatronal/issues/new?template=public_source.yml); el Issue y tu cuenta serán visibles. Proponer una fuente no implica publicar un reporte ni acreditar sus hechos.
 
 ## Proponer una mejora
 
@@ -21,9 +21,9 @@ En la revisión de interfaz, verifica navegación con teclado, etiquetas de cont
 
 ## Cambios al catálogo
 
-El catálogo debe permanecer vacío durante esta fase inicial. No se aceptan reportes reales hasta que estén habilitados los requisitos de [la hoja de ruta](docs/ROADMAP.md).
+El catálogo permanece vacío mientras no se cumplan los requisitos de [la hoja de ruta](docs/ROADMAP.md). Las propuestas públicas son únicamente referencias para revisión.
 
-Cuando se abra la publicación, cada incorporación requerirá revisión humana según [los criterios de moderación](docs/MODERATION.md). Una validación automática solo confirma estructura: no acredita los hechos, la legitimidad de una fuente, la licitud del tratamiento ni el cumplimiento de los criterios editoriales.
+Cuando se abra la publicación, cada incorporación requerirá autorización expresa del responsable del proyecto y revisión humana según [los criterios de moderación](docs/MODERATION.md). Una validación automática solo confirma estructura: no acredita los hechos, la legitimidad de una fuente, la licitud del tratamiento ni el cumplimiento de los criterios editoriales.
 
 Se permiten fixtures completamente sintéticos en `tests/`, identificados como pruebas y sin acusaciones reales. Las demás pruebas con datos se realizan localmente. Mantén siempre los datos de prueba fuera de `site/` y del catálogo publicable. No incluyas evidencia privada, registros descartados o material pendiente de revisión en ninguna rama, commit, Issue o pull request del repositorio público.
 
