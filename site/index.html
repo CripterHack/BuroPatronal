@@ -7,13 +7,16 @@
     <meta name="description" content="Consulta pública de reportes sobre prácticas laborales en México, con fuentes, contexto y criterios de revisión.">
     <meta name="theme-color" content="#125b50">
     <title>Buró Patronal · Información laboral en México</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/brand.svg">
+    <meta property="og:title" content="Buró Patronal · Información laboral con fuentes y contexto">
+    <meta property="og:description" content="Consulta independiente de reportes laborales en México con fuentes y revisión humana.">
     <link rel="stylesheet" href="./assets/styles.css">
     <script type="module" src="./assets/app.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="site-header wrap">
-      <a class="wordmark" href="./">Buró Patronal</a>
+      <a class="wordmark" href="./"><img src="./assets/brand.svg" width="40" height="40" alt=""><span>Buró Patronal</span></a>
       <nav aria-label="Principal">
         <a href="#reportes">Consultar</a>
         <a href="#criterios">Criterios</a>
@@ -22,18 +25,20 @@
     </header>
     <main id="contenido" class="wrap">
       <section class="intro" aria-labelledby="titulo">
+        <p class="eyebrow">DIRECTORIO INDEPENDIENTE · MÉXICO</p>
         <h1 id="titulo">Información laboral para decidir mejor.</h1>
         <p>Consulta reportes públicos sobre prácticas laborales en México. Cada reporte requiere fuentes, contexto y revisión.</p>
         <div class="intro-links">
-          <a href="#reportes">Consultar reportes</a>
+          <a class="primary-link" href="#reportes">Consultar reportes</a>
           <a href="#criterios">Conocer los criterios</a>
           <a href="#participar">Proponer una fuente pública</a>
         </div>
       </section>
 
       <section id="reportes" class="directory" aria-labelledby="directorio-titulo">
+        <p class="section-kicker">01 / Directorio</p>
         <h2 id="directorio-titulo">Consultar reportes</h2>
-        <p>El catálogo comienza vacío. No tener reportes no acredita buenas prácticas.</p>
+        <p>La ausencia de reportes no acredita buenas prácticas.</p>
         <form id="filters" role="search" aria-label="Filtrar reportes">
           <div class="field search-field">
             <label for="query">Empresa o palabra clave</label>
@@ -55,6 +60,7 @@
       </section>
 
       <section id="criterios" class="criteria" aria-labelledby="criterios-titulo">
+        <p class="section-kicker">02 / Metodología</p>
         <h2 id="criterios-titulo">Cómo leer los reportes</h2>
         <div class="criteria-columns">
           <div><h3>Reportado</h3><p>Describe una situación de interés laboral basada en fuentes públicas y verificables, con su contexto. No implica una conclusión judicial.</p></div>
@@ -65,6 +71,7 @@
       </section>
 
       <aside id="participar" class="privacy" aria-labelledby="privacidad-titulo">
+        <p class="section-kicker">03 / Participación</p>
         <h2 id="privacidad-titulo">Primero, tu privacidad.</h2>
         <p>Puedes sugerir una fuente ya pública para revisión, sin enviar testimonios ni datos personales. Los Issues son públicos y muestran tu cuenta de GitHub. No son un canal anónimo ni una denuncia ante una autoridad. La inclusión en el catálogo requiere autorización del responsable del proyecto.</p>
         <p><a href="https://github.com/CripterHack/BuroPatronal/issues/new?template=public_source.yml">Proponer una fuente pública en GitHub</a> · <a href="https://github.com/CripterHack/BuroPatronal/blob/master/docs/PRIVACY.md">Leer la política de privacidad</a>. Para orientación laboral, consulta <a href="https://www.gob.mx/profedet">PROFEDET</a>.</p>

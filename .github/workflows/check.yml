@@ -24,3 +24,19 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Comprobar JavaScript
         run: node --check site/assets/app.js
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install playwright==1.65.3
+      - run: python3 -m playwright install --with-deps chromium
+      - name: Comprobar sitio en Chromium
+        run: |
+          python3 -m http.server 3000 --bind 127.0.0.1 --directory site > "$RUNNER_TEMP/site.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:3000/ -o /dev/null && break; sleep 1; done
+          python3 tests/browser_smoke.py
