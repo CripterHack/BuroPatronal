@@ -33,3 +33,7 @@ Los Issues y las pull requests públicas no sustituyen el canal de recepción. L
 - [ ] Evaluar una infraestructura separada si se necesitan cuentas, recepción de documentos o moderación privada; GitHub Pages solo sirve archivos estáticos.
 
 La prioridad es una consulta clara con información revisada. El proyecto no asignará puntuaciones de culpabilidad ni automatizará decisiones jurídicas.
+
+## Plan de madurez por especificaciones (propuesta, 2026-12-03)
+
+La recepción sigue cerrada. Consulta [la especificación de recepción privada, moderación y branding](superpowers/specs/2026-12-03-recepcion-madurez-design.md) y [el plan de implementación por fases](superpowers/plans/2026-12-03-recepcion-madurez.md). Los gates de apertura son bloqueantes; este plan no autoriza recepción real.
