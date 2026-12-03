@@ -52,7 +52,7 @@ python3 -m unittest discover -s tests -v
 
 La dirección prevista para este repositorio es <https://cripterhack.github.io/BuroPatronal/>. Esa dirección depende de que Pages esté habilitado y el despliegue termine correctamente. Solo se publica el contenido de `site/`; los archivos del resto del repositorio siguen siendo públicos en GitHub.
 
-Consulta [la configuración inicial de GitHub](docs/SETUP.md) para copiar la descripción del repositorio y completar la activación de Pages.
+Consulta [la configuración de GitHub](docs/SETUP.md) para el estado de la descripción, los topics y la activación de Pages.
 
 ## Catálogo público
 
