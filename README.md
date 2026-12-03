@@ -47,10 +47,12 @@ python3 -m unittest discover -s tests -v
 
 1. En el repositorio, abre **Settings → Pages**.
 2. En **Build and deployment → Source**, selecciona **GitHub Actions** si aún no está configurado.
-3. Revisa la ejecución del workflow de publicación después de integrar cambios en `master`.
+3. Si habilitaste Pages después del commit inicial, abre **Actions → Publicar en GitHub Pages → Run workflow**, selecciona `master` y ejecútalo. Los siguientes cambios en `master` publicarán automáticamente.
 4. Usa la URL que muestre GitHub en Pages o en la ejecución del workflow.
 
 La dirección prevista para este repositorio es <https://cripterhack.github.io/BuroPatronal/>. Esa dirección depende de que Pages esté habilitado y el despliegue termine correctamente. Solo se publica el contenido de `site/`; los archivos del resto del repositorio siguen siendo públicos en GitHub.
+
+Consulta [la configuración inicial de GitHub](docs/SETUP.md) para copiar la descripción del repositorio y completar la activación de Pages.
 
 ## Catálogo público
 

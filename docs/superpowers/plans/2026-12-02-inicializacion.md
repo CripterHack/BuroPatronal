@@ -19,7 +19,8 @@ rutas relativas compatibles con `/BuroPatronal/`; conservar rama `master`.
 - [x] Implementar catálogo, filtros, estado vacío y error de carga.
 - [x] Añadir CI y publicación Pages con permisos mínimos.
 - [x] Verificar escritorio/móvil, rutas, filtros y texto no interpretado como HTML.
-- [ ] Revisar el conjunto, inicializar GitHub y comprobar publicación.
+- [x] Revisar el conjunto e inicializar GitHub.
+- [ ] Comprobar publicación: pendiente de habilitar Pages desde GitHub; la conexión rechaza los ajustes de administración con HTTP 403. Pasos en `docs/SETUP.md`.
 
 ## Foco de revisión
 
